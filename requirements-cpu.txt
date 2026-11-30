@@ -1,0 +1,12 @@
+# FastAPI server and multipart image upload API.
+fastapi==0.115.12
+uvicorn==0.34.2
+python-multipart==0.0.20
+
+# Required for the retained CPU person-segmentation model and MoveNet TFLite inference.
+ai-edge-litert==1.2.0
+onnxruntime==1.19.2
+
+# OpenCV/NumPy CV stages, image decode, masks, geometry, warp and compositing.
+opencv-python==4.11.0.86
+numpy==1.26.4
